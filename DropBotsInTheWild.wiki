@@ -1,0 +1,71 @@
+= !DropBots in the Wild =
+[[PageOutline(1-3)]]
+
+This page lists of all of the known !DropBot systems out there in the world. If you have one to add, create a wiki page or add a link to another website/blog documenting your progress and send an email to ryan[dot]fobel[at]utoronto[dot]ca if you want to add a pin to the map.
+
+{{{
+#!html
+<iframe src="https://mapsengine.google.com/map/embed?mid=zcYrlI1tPeqw.kEJHeBT6fEow" width="640" height="480"></iframe>
+}}}
+
+=== [http://microfluidics.utoronto.ca Wheeler Lab] at the University of Toronto (7 systems) ===
+=== Sikanen Lab at the University of Helsinki ===
+Markus Haapala and [http://tuhat.halvi.helsinki.fi/portal/en/persons/tiina-sikanen%28d8c7e6ef-69f7-45ce-b92a-ab50a33ae5a6%29.html Tiina Sikanen]
+{{{
+#!html
+<script type="text/javascript" src="/dropbot/media/university_of_helsinki/jbcore/juicebox.js"></script><script type="text/javascript">// <![CDATA[	 	 
+new juicebox({	 	 
+containerid:'juicebox-container',	 	 
+baseURL:'/dropbot/media/university_of_helsinki/',	 	 
+backgroundColor:'rgba(0,0,0,.9)',	 	 
+galleryHeight:'600',	 	 
+galleryWidth:'708'	 	 
+});
+// ]]></script>	 	 
+<div id="juicebox-container"></div>	 	 
+}}}
+
+=== [http://www.chemistry.ucla.edu/directory/garrell-robin-l Garrell Lab] at UCLA ===
+[[Image(Garrell lab dropbot.jpg​, 600px)]]
+
+=== [http://web.stanford.edu/group/sjeffreylab/ Jeffrey Lab] at Stanford ===
+
+=== [http://foundry.lbl.gov Biological Nanostructures Facility] at LBNL ===
+The Biological Nanostructures Facility,
+The Molecular Foundry,
+Lawrence Berkeley National Labs, California
+
+=== [http://www.imt.kit.edu/index.php Institute of Microstructure Technology] at KIT ===
+Karlsruhe Institute of Technology
+[[BR]]
+[[Image(KIT.jpg​, 600px)]]
+
+=== [http://www.sustc.edu.cn/en/faculty/view/alias/VgOy8T1coh Cheng Lab] at SUSTC ===
+South University of Science and Technology of China (SUSTC), Shenzhen
+[[BR]]
+[[Image(Cheng lab 1.jpg​, 340px)]]
+[[Image(Cheng lab 2.jpg​, 260px)]]
+
+=== [http://www.benhawkinsresearch.com/ Biomicrofluidics] and [http://www.sjsu.edu/mems/ MEMS] labs at San Jose State University ===
+San Jose, California
+
+=== [http://www.meetup.com/Dutch-DIY-Bio/ Dutch-DIY-Bio] at Waag ===
+Amsterdam, Netherlands
+
+=== [http://www.jbei.org/ Joint BioEnergy Institute] of LBNL ===
+Lawrence Berkeley National Lab, California
+
+Here are the [https://mail.google.com/mail/u/0/#search/stl/14f94760c83b9805 STL files] for a 3D printed case.
+
+[[Image(JBEI.jpg​, 400px)]]
+
+=== [http://www.shcc.org/index.php/research/horton-laboratory/ Horton Lab] at the Shriners Hospital for Children ===
+Portland, Oregon
+
+=== Sergey Sheludko ===
+Moscow, Russia
+
+=== Rüdiger Trojok of http://auryn.bio ===
+Berlin, Germany
+
+[[Image(Berlin.jpg​, 600px)]]

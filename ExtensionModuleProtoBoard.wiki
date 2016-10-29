@@ -1,0 +1,6 @@
+= Extension module proto board =
+[[PageOutline]]
+
+== Hardware ==
+
+You can download the [http://www.kicad-pcb.org KiCAD] files for the Extension module proto board [https://github.com/wheeler-microfluidics/kicad___extension_module_proto_board here].
