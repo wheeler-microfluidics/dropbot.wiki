@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [120-channel device connector](#120-channel-device-connector)
+  - [Pogo pin circuit board](#pogo-pin-circuit-board)
+  - [Mechanical parts](#mechanical-parts)
+    - [3D printed parts](#3d-printed-parts)
+    - [Laser cut parts](#laser-cut-parts)
+    - [Hardware](#hardware)
+  - [Assembly](#assembly)
+    - [Tools needed](#tools-needed)
+    - [Step 1](#step-1)
+    - [Step 2](#step-2)
+    - [Step 3](#step-3)
+    - [Step 4](#step-4)
+    - [Step 5](#step-5)
+  - [Lighting](#lighting)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 120-channel device connector
 ============================
 
