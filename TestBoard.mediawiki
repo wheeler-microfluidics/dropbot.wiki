@@ -1,9 +1,8 @@
 = Test board =
-[[PageOutline]]
 
-The test board is used to calibrate the impedance sensing circuit on the ControlBoard and for testing switches on the [HighVoltageSwitchingBoard HighVoltageSwitchingBoards].
+The test board is used to calibrate the impedance sensing circuit on the ControlBoard and for testing switches on the [[HighVoltageSwitchingBoard|high voltage switching boards]].
 
-[[Image(http://microfluidics.utoronto.ca/dropbot/media/test_board.jpg)]]
+[[http://microfluidics.utoronto.ca/dropbot/media/test_board.jpg]]
 
 == Hardware ==
 
