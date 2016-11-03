@@ -72,7 +72,7 @@ The device load circuit measures the impedance between all actuated electrodes a
 
 === Procedure ===
 # Launch the Microdrop application.
-# ''(optional)'' Install the [AntiAliasingFilterShield#Installation AntiAliasingFilterShield] and verify that it is enabled.
+# ''(optional)'' Install the [[AntiAliasingFilterShield#anti-aliasing-filter-shield]] and verify that it is enabled.
 # Select the menu item `Tools/DMF control board/Calibration/Calibrate device load`. [[http://microfluidics.utoronto.ca/dropbot/media/calibrate_device_load/images/1-intro.jpg]]
 # Connect the TestBoard to the !DropBot following the wizard's instructions, i.e., 
 ## Connect the !DropBot `Out to Amp` to the amplifier input.
