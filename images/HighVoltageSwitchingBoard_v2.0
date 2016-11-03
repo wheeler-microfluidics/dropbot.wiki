@@ -1,0 +1,12 @@
+''Note: this page refers to a previous version (v2.0) of the HighVoltageSwitchingBoard.''
+
+[[Image(http://microfluidics.utoronto.ca/dropbot/media/HV_switching_board/v2.0/High-voltage_switching_board_v2.0.jpg)]]
+
+== Setting the board address ==
+
+Because multiple switching boards can be daisy-chained together, each one must have a unique address (set by the 12-position dip switch SW1). '''Note that DIP switches come from the factory in the ON state. They must be turned OFF or have their addresses set appropriately BEFORE powering on the board or it will cause a short circuit.''' For a 40, 80, or 120-channel system, set the addresses as follows (all switches should be OFF except for those specified):
+
+||= '''Board''' =||= '''Channels''' =||= '''Positions on''' =||= '''Image''' =||
+||  1  ||  0-39  ||  2, 6, 10  ||  [[Image(http://microfluidics.utoronto.ca/dropbot/media/HV_switching_board/v2.0/board_1_ch0-39.jpg)]]  ||
+||  2  ||  40-79  ||  1, 6, 10  ||  [[Image(http://microfluidics.utoronto.ca/dropbot/media/HV_switching_board/v2.0/board_2_ch40-79.jpg)]]  ||
+||  3  ||  80-119  ||  2, 5, 10  ||  [[Image(http://microfluidics.utoronto.ca/dropbot/media/HV_switching_board/v2.0/board_3_ch80-119.jpg)]]  ||
