@@ -1,6 +1,17 @@
 # Signal generator board
 
-[PageOutline](PageOutline "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Signal generator board](#signal-generator-board)
+  - [Firmware](#firmware)
+    - [Flashing](#flashing)
+  - [Hardware](#hardware)
+    - [Jumpers](#jumpers)
+    - [Calibration](#calibration)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 The signal generator board produces sine waves at voltages up to 20
 Vpk-pk and frequencies ranging from 100 Hz to 50 kHz. It communicates

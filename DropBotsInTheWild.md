@@ -1,6 +1,25 @@
 # \!DropBots in the Wild
 
-[PageOutline(1-3)](PageOutline\(1-3\) "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [\!DropBots in the Wild](#%5Cdropbots-in-the-wild)
+    - [Wheeler Lab at the University of Toronto (7 systems)](#wheeler-lab-at-the-university-of-toronto-7-systems)
+    - [Sikanen Lab at the University of Helsinki](#sikanen-lab-at-the-university-of-helsinki)
+    - [Garrell Lab at UCLA](#garrell-lab-at-ucla)
+    - [Jeffrey Lab at Stanford](#jeffrey-lab-at-stanford)
+    - [Biological Nanostructures Facility at LBNL](#biological-nanostructures-facility-at-lbnl)
+    - [Institute of Microstructure Technology at KIT](#institute-of-microstructure-technology-at-kit)
+    - [Cheng Lab at SUSTC](#cheng-lab-at-sustc)
+    - [Biomicrofluidics and MEMS labs at San Jose State University](#biomicrofluidics-and-mems-labs-at-san-jose-state-university)
+    - [Dutch-DIY-Bio at Waag](#dutch-diy-bio-at-waag)
+    - [Joint BioEnergy Institute of LBNL](#joint-bioenergy-institute-of-lbnl)
+    - [Horton Lab at the Shriners Hospital for Children](#horton-lab-at-the-shriners-hospital-for-children)
+    - [Sergey Sheludko](#sergey-sheludko)
+    - [Rüdiger Trojok of http://auryn.bio](#r%C3%BCdiger-trojok-of-httpaurynbio)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 This page lists of all of the known \!DropBot systems out there in the
 world. If you have one to add, create a wiki page or add a link to

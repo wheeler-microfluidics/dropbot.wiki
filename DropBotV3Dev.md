@@ -1,6 +1,27 @@
 # \!DropBot v3 Development
 
-[PageOutline(1-3)](PageOutline\(1-3\) "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [\!DropBot v3 Development](#%5Cdropbot-v3-development)
+  - [1\. HV switching](#1%5C-hv-switching)
+    - [~~1a. Demonstrate switching of HV DC~~](#1a-demonstrate-switching-of-hv-dc)
+      - [HV507 chip properties:](#hv507-chip-properties)
+      - [Links:](#links)
+    - [1b. Design proto board](#1b-design-proto-board)
+    - [1c. Develop firmware to control HV switching from Python](#1c-develop-firmware-to-control-hv-switching-from-python)
+    - [1d. Test maximum frequency (hardware and soft SPI)](#1d-test-maximum-frequency-hardware-and-soft-spi)
+    - [1e. Modify device holder to accommodate PCBs](#1e-modify-device-holder-to-accommodate-pcbs)
+    - [1f. Test moving drops](#1f-test-moving-drops)
+    - [1g. Design PCB](#1g-design-pcb)
+  - [2\. Integrated HV power source](#2%5C-integrated-hv-power-source)
+    - [2a. Test HV boost converter](#2a-test-hv-boost-converter)
+    - [2b. Modify design for digital control by Arduino](#2b-modify-design-for-digital-control-by-arduino)
+    - [2c. Design PCB](#2c-design-pcb)
+  - [Progress](#progress)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 This page provides an overview of the new hardware development, broken
 down into sub-tasks.

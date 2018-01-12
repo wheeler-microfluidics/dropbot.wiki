@@ -1,6 +1,35 @@
 # Development Roadmap
 
-[PageOutline(1-4)](PageOutline\(1-4\) "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Development Roadmap](#development-roadmap)
+  - [Software](#software)
+    - [1\. New API](#1%5C-new-api)
+      - [Device connection graph](#device-connection-graph)
+      - [Device attributes](#device-attributes)
+      - [Electrode attributes](#electrode-attributes)
+      - [Electrode interface attributes](#electrode-interface-attributes)
+      - [Electrode geometry](#electrode-geometry)
+      - [Extension tables](#extension-tables)
+    - [2\. High-level protocols](#2%5C-high-level-protocols)
+      - [a. Sub-protocols](#a-sub-protocols)
+      - [b. Device connection map](#b-device-connection-map)
+      - [c. Auto-translation](#c-auto-translation)
+      - [d. Auto-splitting/dispensing](#d-auto-splittingdispensing)
+      - [e. Planning](#e-planning)
+    - [3\. Plugin framework 2.0](#3%5C-plugin-framework-20)
+      - [a. Transition to signalling events over zeromq sockets](#a-transition-to-signalling-events-over-zeromq-sockets)
+    - [4\. Improved video support](#4%5C-improved-video-support)
+      - [a. Integrated video recording](#a-integrated-video-recording)
+      - [b. Provide a simple means for plugins to access raw video frames](#b-provide-a-simple-means-for-plugins-to-access-raw-video-frames)
+  - [Hardware](#hardware)
+    - [1\. Make low-cost, field-portable version of the \!DropBot](#1%5C-make-low-cost-field-portable-version-of-the-%5Cdropbot)
+    - [2\. Integrate magnet for separation](#2%5C-integrate-magnet-for-separation)
+    - [3\. Integrate micro PMT](#3%5C-integrate-micro-pmt)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Software
 

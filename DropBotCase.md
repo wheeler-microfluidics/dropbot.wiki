@@ -1,6 +1,19 @@
 # \!DropBot case
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-[PageOutline(1-3)](PageOutline\(1-3\) "wikilink")
+- [\!DropBot case](#%5Cdropbot-case)
+  - [Mechanical parts](#mechanical-parts)
+    - [Laser cut parts](#laser-cut-parts)
+    - [Hardware](#hardware)
+  - [Assembly instructions](#assembly-instructions)
+    - [Step 1: Assemble the all sides of the case except the front by inserting the tabs in their respective slots](#step-1-assemble-the-all-sides-of-the-case-except-the-front-by-inserting-the-tabs-in-their-respective-slots)
+    - [Step 2: Fasten with machine screws/nuts](#step-2-fasten-with-machine-screwsnuts)
+    - [Step 3: Insert 4 rubber feet into the holes in the bottom of the case](#step-3-insert-4-rubber-feet-into-the-holes-in-the-bottom-of-the-case)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 [Image(http://microfluidics.utoronto.ca/dropbot/media/case/case.png,
 nolink)](Image\(http://microfluidics.utoronto.ca/dropbot/media/case/case.png,_nolink\) "wikilink")

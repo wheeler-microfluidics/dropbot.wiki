@@ -1,6 +1,18 @@
 # Stuffing the case
 
-[PageOutline(1-3)](PageOutline\(1-3\) "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Stuffing the case](#stuffing-the-case)
+  - [Step 1: Install the power supply unit (PSU)](#step-1-install-the-power-supply-unit-psu)
+  - [Step 2: Assemble the control board/signal generator board/Arduino](#step-2-assemble-the-control-boardsignal-generator-boardarduino)
+  - [Step 3: Set the switching board addresses](#step-3-set-the-switching-board-addresses)
+  - [Step 4: Assemble the switching board stack](#step-4-assemble-the-switching-board-stack)
+  - [Step 5: Connect the cables](#step-5-connect-the-cables)
+  - [Step 6: Stuff the boards](#step-6-stuff-the-boards)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Step 1: Install the power supply unit (PSU)
 

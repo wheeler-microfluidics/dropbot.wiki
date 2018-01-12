@@ -1,6 +1,15 @@
 # FAQ
 
-[PageOutline(1-3)](PageOutline\(1-3\) "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [FAQ](#faq)
+  - [1\. How much does it cost?](#1%5C-how-much-does-it-cost)
+  - [2\. How long does it take to assemble a \!DropBot system?](#2%5C-how-long-does-it-take-to-assemble-a-%5Cdropbot-system)
+  - [3\. How difficult is it to build a \!DropBot?](#3%5C-how-difficult-is-it-to-build-a-%5Cdropbot)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 1\. How much does it cost?
 

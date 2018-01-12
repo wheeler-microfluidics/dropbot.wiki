@@ -1,6 +1,19 @@
 # Troubleshooting
 
-[PageOutline](PageOutline "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Troubleshooting](#troubleshooting)
+  - [Control board](#control-board)
+    - [Flashing new firmware onto the Arduino](#flashing-new-firmware-onto-the-arduino)
+    - [Verifying the control board firmware](#verifying-the-control-board-firmware)
+    - [Can't connect to the control board](#cant-connect-to-the-control-board)
+    - [The \!DropBot power supply doesn't turn on](#the-%5Cdropbot-power-supply-doesnt-turn-on)
+    - [Error message: "Analog channels \!\[0,1\] appear to be damaged. You may need to replace the op-amp on the control board"](#error-message-analog-channels-%5C%5C01%5C-appear-to-be-damaged-you-may-need-to-replace-the-op-amp-on-the-control-board)
+      - [Analog reference is too low](#analog-reference-is-too-low)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Control board
 

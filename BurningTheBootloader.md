@@ -1,6 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Burning the bootloader](#burning-the-bootloader)
+  - [Step 1: Connect the ISP header on the target board to the Arduino Mega 2560 using 6 M/F jumper wires](#step-1-connect-the-isp-header-on-the-target-board-to-the-arduino-mega-2560-using-6-mf-jumper-wires)
+  - [Step 2: Program the ArduinoISP sketch to the Arduino Mega 2560](#step-2-program-the-arduinoisp-sketch-to-the-arduino-mega-2560)
+  - [Step 3: Flash the bootloader](#step-3-flash-the-bootloader)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Burning the bootloader
 
-[PageOutline(1-3)](PageOutline\(1-3\) "wikilink") Before you can flash
+Before you can flash
 firmware to the ATMega328P chip, you'll need to burn a bootloader using
 an [ISP](http://en.wikipedia.org/wiki/In-system_programming) programmer
 (note that you only need to do this once). Subsequent

@@ -1,6 +1,21 @@
 # High-voltage switching board
 
-[PageOutline](PageOutline "wikilink")
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [High-voltage switching board](#high-voltage-switching-board)
+  - [Firmware](#firmware)
+    - [Flashing](#flashing)
+  - [Hardware](#hardware)
+    - [Jumpers](#jumpers)
+    - [Setting the board address](#setting-the-board-address)
+  - [Test channels](#test-channels)
+    - [Overview](#overview)
+    - [Procedure](#procedure)
+    - [Troubleshooting](#troubleshooting)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 The High-voltage switching board controls the on/off state of the DMF
 electrodes. Each board controls 40-channels and multiple boards can be
