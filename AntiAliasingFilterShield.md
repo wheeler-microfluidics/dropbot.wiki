@@ -1,7 +1,7 @@
 Anti-aliasing filter shield
 ===========================
 
-![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/anti-aliasing filter.jpg)
+![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/anti-aliasing%20filter.jpg)
 
 Introduction
 ------------
