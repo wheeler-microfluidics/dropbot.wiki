@@ -1,0 +1,63 @@
+# Burning the bootloader
+
+[PageOutline(1-3)](PageOutline\(1-3\) "wikilink") Before you can flash
+firmware to the ATMega328P chip, you'll need to burn a bootloader using
+an [ISP](http://en.wikipedia.org/wiki/In-system_programming) programmer
+(note that you only need to do this once). Subsequent
+programming/updating of the firmware can be done through the programming
+header using an [FTDI
+cable](http://www.digikey.com/product-detail/en/TTL-232R-5V/768-1028-ND/2003493).
+
+If you don't have an ISP programmer, you can use another Arduino (in our
+case, the Mega 2560 used by the control board) using the [ArduinoISP
+sketch](http://arduino.cc/en/Tutorial/ArduinoISP). All you'll need are 6
+\!Male/Female jumper wires (e.g.,
+<https://www.sparkfun.com/products/9140>).
+
+## Step 1: Connect the ISP header on the target board to the Arduino Mega 2560 using 6 M/F jumper wires
+
+ISP headers have the following pinout:
+
+[Image(6-pin ISP
+header.svg​)](Image\(6-pin_ISP_header.svg​\) "wikilink")
+
+Using jumper wires make the connections in the following table:
+
+||= **Target board ISP header pin** =||= **Arduino Mega 2560 pin** =||=
+**Color of wire in photos** =|| || 1: MISO || 50 || yellow || || 2: VCC
+|| +5V || red || || 3: SCK || 52 || green || || 4: MOSI || 51 || blue ||
+|| 5: SS/RST || 53 || yellow || || 6: GND || GND || black ||
+[BR](BR "wikilink") [BR](BR "wikilink") Here's a photo showing both
+boards connected by jumper wires and ready for flashing:
+
+[Image(connecting\_ISP\_header.jpg,
+600px)](Image\(connecting_ISP_header.jpg,_600px\) "wikilink")
+
+Here's a close-up of the target board's ISP header:
+
+[Image(connecting\_ISP\_header\_closeup\_signal\_generator.jpg,
+600px)](Image\(connecting_ISP_header_closeup_signal_generator.jpg,_600px\) "wikilink")
+
+and a close-up of the Arduino Mega 2560 connections (note that the +5V
+and GND connections are not shown):
+
+[Image(connecting\_ISP\_header\_closeup\_mega.jpg,
+600px)](Image\(connecting_ISP_header_closeup_mega.jpg,_600px\) "wikilink")
+
+## Step 2: Program the ArduinoISP sketch to the Arduino Mega 2560
+
+a. If you haven't already, download and install the Arduino 1.0.x or
+1.5.x IDE available [here](http://arduino.cc/en/Main/Software). b. Make
+sure that the Arduino Mega 2560 is plugged into the USB port. c. From
+the "\!Tools/Port" menu, select the appropriate port that corresponds to
+the Mega 2560. d. From the "\!Tools/Board" menu, select "Arduino Mega or
+Mega 2560". e. Load the "ArduinoISP" sketch from the menu:
+"\!File/Examples/ArduinoISP". f. Click the "Upload" button. g. Wait for
+the status message "Done Uploading."
+
+## Step 3: Flash the bootloader
+
+a. From the "\!Tools/Board" menu, select "Arduino Uno". b. From the
+"\!Tools/Programmer" menu, select "Arduino as ISP". c. From the "Tools"
+menu, select "Burn bootloader". d. After about a minute, the status
+message should say "Done burning bootloader".

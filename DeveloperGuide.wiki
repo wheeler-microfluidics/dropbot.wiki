@@ -1,8 +1,0 @@
-= !DeveloperGuide =
-
-To get started developing hardware/software for the !DropBot, you may want to familiarize yourself with some of the development tools that we use (e.g., [http://kicad-pcb.org/ KiCad], [https://git-scm.com/ git], [http://pandas.pydata.org/ pandas]). Here's a list of links to some online tutorials that we've found useful:
-
-* [http://kicad-pcb.org/ KiCad]: [http://kicad-pcb.org/help/tutorials/ list of tutorials], [https://www.youtube.com/user/contextualelectronic/playlists videos]
-* [http://pandas.pydata.org/ Pandas]: [https://www.youtube.com/watch?v=5JnMutdy6Fw video]
-
-Also, feel free to check out our DevelopmentRoadmap and join the [https://groups.google.com/forum/#!forum/dropbot-dev ​development mailing list].
