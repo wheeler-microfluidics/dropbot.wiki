@@ -1,4 +1,4 @@
-\= Welcome to the DropBot wiki =
+# Welcome to the DropBot wiki
 
 This wiki contains documentation for the
 \[http://microfluidics.utoronto.ca/dropbot DropBot\] Digital
