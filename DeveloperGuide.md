@@ -1,4 +1,4 @@
-# \!DeveloperGuide
+# DeveloperGuide
 
 To get started developing hardware/software for the \!DropBot, you may
 want to familiarize yourself with some of the development tools that we
@@ -12,6 +12,6 @@ online tutorials that we've found useful:
   - [Pandas](http://pandas.pydata.org/):
     [video](https://www.youtube.com/watch?v=5JnMutdy6Fw)
 
-Also, feel free to check out our DevelopmentRoadmap and join the
+Also, feel free to check out our [[Development Roadmap|DevelopmentRoadmap]] and join the
 [​development mailing
 list](https://groups.google.com/forum/#!forum/dropbot-dev).
