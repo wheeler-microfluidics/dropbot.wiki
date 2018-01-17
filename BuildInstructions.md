@@ -21,8 +21,7 @@ children. Keep the electronics away from liquids.
 
 We are constantly seeking ways to improve DropBot. If you have any ideas to
 make it more functional, easier to use, cheaper, or [[safer|Safety]], please
-[log a feature
-request](http://microfluidics.utoronto.ca/trac/dropbot/newticket) or send an
+[log an issue](https://github.com/wheeler-microfluidics/dropbot/issues) or send an
 email to the [developer
 list](https://groups.google.com/forum/#!forum/dropbot-dev).
 
@@ -48,8 +47,8 @@ additional fees for a multi-project panel and complex shapes). The default
 board options are fine, but you can pay extra if you want a color other than
 green and/or to get a silk screen layer on the bottom (which is a good idea).
 The merged gerber panel includes 2 [[ControlBoards|ControlBoard]], 2
-[[SignalGeneratorBoards|SignalGeneratorBoard]], 4 [[HighVoltageSwitchingBoards|HighVoltageSwitchingBoard]], 2 [[120ChannelDeviceConnector boards|120ChannelDeviceConnector]], 3 [[TestBoards|TestBoard]], and 4
-[[AntiAliasingFilterShields|AntiAliasingFilterShield]]. Not all of these boards
+[[Signal Generator Boards|SignalGeneratorBoard]], 4 [[High-Voltage Switching Boards|HighVoltageSwitchingBoard]], 2 [[120 Channel Device Connector boards|120ChannelDeviceConnector]], 3 [[Test Boards|TestBoard]], and 4
+[[Anti-Aliasing Filter Shields|AntiAliasingFilterShield]]. Not all of these boards
 are needed for a working system (e.g., there's an extra copy of each of the
 required boards, and the TestBoard are optional). If you want to create a
 custom panel (e.g., if you want to change the number of copies of the various
@@ -61,12 +60,12 @@ that explains the process.
 
 You'll need to solder the PCBs yourself, or alternatively, you can have them assembled by a 3rd party (e.g., [Gold Phoenix](http://www.goldphoenixpcb.com/html/asmprice/SMT-Specials.html)), though assembly can be prohibitively expensive for small volumes. If you do decide to have boards assembled by Gold Phoenix, you may be able to save on the stencil fee (~$200/board design), since they should have stencils on file from previous orders. Note that each of the following links points to a zip files that was used to fabricate batch of a single design (Note that the files and BOMs have been updated to fix some errors, but the stencils should remain unchanged).
 
--   control board v2.1.1: [RYFO01CAO17242](http://microfluidics.utoronto.ca/downloads/RYFO01CAO17242-control_board_v2.1.1-Rev2.zip)
--   signal generator board v1.2: [RYFO01CAO17243](http://microfluidics.utoronto.ca/downloads/RYFO01CAO17243-signal_generator_board_v1.2-Rev2.zip)
--   40-channel HV switching board v2.1: [RYFO01CAO17241](http://microfluidics.utoronto.ca/downloads/RYFO01CAO17241-40-channel_HV_switching_board_v2.1-Rev2.zip)
+-   control board v2.1.1: [RYFO01CAO17242](https://github.com/wheeler-microfluidics/kicad___dmf_control_board/archive/master.zip)
+-   signal generator board v1.2: [RYFO01CAO17243](https://github.com/wheeler-microfluidics/kicad___signal_generator_board/archive/master.zip)
+-   40-channel HV switching board v2.1: [RYFO01CAO17241](https://github.com/wheeler-microfluidics/kicad___40-channel_HV_switching_board/archive/master.zip)
 
-In the past, we've always soldered the [[120ChannelDeviceConnector board|120ChannelDeviceConnector]],
-[[ExtensionModuleProtoBoard|ExtensionModuleProtoBoard]] and [[TestBoard|TestBoard]] by
+In the past, we've always soldered the [[120 Channel Device Connector board|120ChannelDeviceConnector]],
+[[Extension Module Proto Board|ExtensionModuleProtoBoard]] and [[Test Board|TestBoard]] by
 hand, so there are no stencils on file. If you decide to get any of these
 assembled, please post the stencil reference number here. Also, some of the
 parts on the included Bills of Materials are highlighted in red, which
@@ -81,7 +80,7 @@ afterwards.
 
 #### Tips for soldering
 
-If you're soldering the [120ChannelDeviceConnector board](120ChannelDeviceConnector)
+If you're soldering the [[120-Channel Device Connector board|120ChannelDeviceConnector]]
 yourself, check out [this page](https://sites.google.com/a/lbl.gov/dmf-at-the-foundry/home/dropbot/pogo-pin-circuit-board)
 for some helpful tips.
 
@@ -102,7 +101,7 @@ Most other parts can be obtained from either [McMaster-Carr](http://www.mcmaster
 
 | **Quantity**      | **Description**                                                  | **Source**                                                                                                 |
 |-------------------|------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| 1                 | Control board                                                    | [[Fabricate PCBs and solder|ControlBoard]]                                                                 |
+| 1                 | Control board                                                    |[[Fabricate PCBs and solder|ControlBoard]]                                                                 |
 | 1                 | Anti-aliasing filter shield                                      | [[Fabricate PCBs and solder|AntiAliasingFilterShield]]                                                     |
 | 1                 | Signal generator board                                           | [[Fabricate PCBs and solder|SignalGeneratorBoard]]                                                         |
 | 3                 | High-voltage switching board                                     | [[Fabricate PCBs and solder|HighVoltageSwitchingBoard]]                                                    |
