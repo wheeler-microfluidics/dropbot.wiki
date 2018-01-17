@@ -35,7 +35,7 @@ Pogo pin circuit board
 Mechanical parts
 ----------------
 
-All parts are described in the [120-channel device connector repository](http://microfluidics.utoronto.ca/git/sketchup___120-channel_device_connector.git), which also contains \`stl\` files for all 3D printed parts and \`svg\` files for laser cut parts. The collection of files can be downloaded by clicking on the latest "snapshot" link.
+All parts are described in the [120-channel device connector repository](https://github.com/wheeler-microfluidics/sketchup___120-channel_device_connector), which also contains \`stl\` files for all 3D printed parts and \`svg\` files for laser cut parts. The collection of files can be downloaded by clicking on the latest "snapshot" link.
 
 ### 3D printed parts
 
