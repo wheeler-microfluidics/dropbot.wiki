@@ -6,7 +6,7 @@ Anti-aliasing filter shield
 Introduction
 ------------
 
-The [Control Board]'s circuit for measuring device capacitance/impedance is sensitive to high-frequency noise as can be seen in the following image of the feedback signal measured while actuating a test capacitor with a 1 kHz signal. Figures (a) and (b) show the time and frequency domain representations of the measured signal. The noise is a combination of higher-order harmonics and a high-frequency noise source of unknown origin. Figures (c) and (d) show the same signal after applying a low-pass filter.
+The [Control Board](https://github.com/wheeler-microfluidics/dropbot/wiki/ControlBoard)'s circuit for measuring device capacitance/impedance is sensitive to high-frequency noise as can be seen in the following image of the feedback signal measured while actuating a test capacitor with a 1 kHz signal. Figures (a) and (b) show the time and frequency domain representations of the measured signal. The noise is a combination of higher-order harmonics and a high-frequency noise source of unknown origin. Figures (c) and (d) show the same signal after applying a low-pass filter.
 
 ![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/feedback_signal_FFT_\(noisy_and_filtered\).jpg)
 
@@ -19,7 +19,7 @@ The anti-aliasing filter shield piggy-backs on top of the ControlBoard. It taps 
 Hardware
 --------
 
-You can download the [KiCAD](http://www.kicad-pcb.org) files for the shield [here](http://microfluidics.utoronto.ca/git/kicad___anti-aliasing_filter_shield.git).
+You can download the [KiCAD](http://www.kicad-pcb.org) files for the shield [here](https://github.com/wheeler-microfluidics/kicad___anti-aliasing_filter_shield).
 
 Installation
 ------------
