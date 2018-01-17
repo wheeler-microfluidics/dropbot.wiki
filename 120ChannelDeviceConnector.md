@@ -29,7 +29,7 @@ Pogo pin circuit board
 
 ![](http://microfluidics.utoronto.ca/dropbot/media/120-channel_device_connector/pogo-pin_connector_board.png)
 
- - [Hardware designs](http://microfluidics.utoronto.ca/git/kicad___120-channel_pogo_pin_board.git)
+ - [Hardware designs](https://github.com/wheeler-microfluidics/kicad___120-channel_pogo_pin_board)
  - If you're soldering this board yourself, check out [this page](https://sites.google.com/a/lbl.gov/dmf-at-the-foundry/home/dropbot/pogo-pin-circuit-board) for some helpful tips.
 
 Mechanical parts
