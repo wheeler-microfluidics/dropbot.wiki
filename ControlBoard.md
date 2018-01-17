@@ -123,28 +123,28 @@ calibrate the ControlBoard to match the actual resistance and parasitic
 capacitance values of the attenuation circuitry.
 
 ### Procedure 
-1 Launch the Microdrop application. 
-2 (_optional_)If this is not the first time calibrating the
+1. Launch the Microdrop application. 
+2. (_optional_)If this is not the first time calibrating the
 DropBot, you may want to reset the calibration values to ensure
 appropriate initial conditions for the fitting process used during
 calibration. To reset the calibration to defaults, select the menu item
 `Tools/DMF control board/Configuration/Reset to default values`. 
-3 Select the menu item `Tools/DMF control board/Calibration/Calibrate
+3. Select the menu item `Tools/DMF control board/Calibration/Calibrate
 reference load`.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/1-intro.jpg\]\]
-\# Connect an oscilloscope to the output of the amplifier following the
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/1-intro.jpg)
+4. Connect an oscilloscope to the output of the amplifier following the
 wizard’s instructions.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/2-connect
-hardware.jpg\]\] \# Select the calibration frequencies (or accept the
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate_reference_load/images/2-connect%20hardware.jpg)
+5. Select the calibration frequencies (or accept the
 defaults).
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/3-select
-frequencies.jpg\]\] \# Follow the prompts of the calibration wizard,
+ ![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/3-select%20frequencies.jpg)
+6. Follow the prompts of the calibration wizard,
 entering the AC RMS voltage measured by the oscilloscope at each step.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/4-record
-measurements.jpg\]\] \# Verify that the calibration fits look
+ ![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/4-record%20measurements.jpg) 
+7. Verify that the calibration fits look
 reasonable. If so, click `Apply`.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/5-view
-results.jpg\]\] \#’‘(optional)’’ Now that you’ve calibrated the
+ ![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/5-view%20results.jpg) 
+8. (_optional_) Now that you’ve calibrated the
 reference load, you may wish to enable auto-amplifier-gain adjustment.
 From the menu, select `Tools/DMF control board/Configuration/Edit
 settings`, and click on the `Auto_adjust_amplifier_gain` check box.
@@ -160,31 +160,34 @@ velocity. Impedance is inversely proportional to the volume of liquid
 between the actuated electrodes and the top plate.
 
 ### Procedure
- \# Launch the Microdrop application. \#
-’‘(optional)’‘Install the
-\[\[AntiAliasingFilterShield\#anti-aliasing-filter-shield\]\] and verify
-that it is enabled. \# Select the menu item `Tools/DMF control
+1. Launch the Microdrop application. 
+2. (_optional_)Install the
+[[Anti-Aliasing Filter Shield|AntiAliasingFilterShield]] and verify
+that it is enabled. 
+3. Select the menu item `Tools/DMF control
 board/Calibration/Calibrate device load`.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/1-intro.jpg\]\]
-\# Connect the TestBoard to the \!DropBot following the wizard’s
-instructions, i.e., \#\# Connect the \!DropBot `Out to Amp` to the
-amplifier input. \#\# Connect the amplifier output to \!DropBot `In from
-Amp`. \#\# Connect the HV signal cable for \!DropBot channels `0-39` to
-the TestBoard. \#\# Clip the `red` alligator clip on the feedback cable
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/1-intro.jpg)
+4. Connect the TestBoard to the DropBot following the wizard’s
+instructions, i.e., 
+    - Connect the DropBot `Out to Amp` to the
+amplifier input. 
+    - Connect the amplifier output to \!DropBot `In from
+Amp`. 
+    - Connect the HV signal cable for \!DropBot channels `0-39` to
+the TestBoard. 
+    - Clip the `red` alligator clip on the feedback cable
 to the TestBoard’s ground pad.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/2-connect
-hardware.jpg\]\] \# Select the calibration frequencies (or accept the
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/2-connect%20hardware.jpg)
+5. Select the calibration frequencies (or accept the
 defaults).
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/3-select
-frequencies.jpg\]\] \# The system will perform a series of measurements
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/3-select%20frequencies.jpg)
+6. The system will perform a series of measurements
 across a range of frequencies and capacitance values. This can take
 several minutes.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/4-record
-measurements.jpg\]\] \# Verify that the RMSE, CV and bias look
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/4-record%20measurements.jpg)
+7. Verify that the RMSE, CV and bias look
 reasonable. If so, click `Apply`. The following images show some typical
-results’‘with’‘and’‘without’’ the AntiAliasingFilterShield,
+results _with_ and _without_ the [[Anti-Aliasing Filter Shield|AntiAliasingFilterShield]],
 respectively.
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/5-view
-results.jpg\]\]
-\[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/5-view
-results (filter off).jpg\]\]
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/5-view%20results.jpg)
+![](http://microfluidics.utoronto.ca/dropbot/media/calibrate\_device\_load/images/5-view%20results%20(filter%20off).jpg)
