@@ -170,7 +170,7 @@ Tools required
 Assembly
 --------
 
- - Step 1: [Install the Microdrop software](https://github.com/wheeler-microfluidics/microdrop/wiki/UserGuide#downloading-the-microdrop-software)
+ - Step 1: [Install the Microdrop software](https://github.com/sci-bots/microdrop/wiki/Install-MicroDrop)
  - Step 2: [Install the control board plugin](https://github.com/wheeler-microfluidics/microdrop/wiki/UserGuide#installing-the-control-board-plugin)
  - Step 3: [Install the Arduino Mega 2560 driver](https://github.com/wheeler-microfluidics/microdrop/wiki/UserGuide#installing-the-device-driver)
  - Step 4. [[Burn a bootloader|BurningTheBootloader]] onto the signal generator board
