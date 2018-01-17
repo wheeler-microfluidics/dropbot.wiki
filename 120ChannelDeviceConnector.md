@@ -60,12 +60,12 @@ These parts should be cut from 3mm clear acrylic.
 
 ### Hardware
 
-| **Quantity**   | **Description**                               | **Image**                                             |
+| **Quantity**   | **Description**                               | **Source**                                             |
 | -------------- | --------------------------------------------- | ----------------------------------------------------- |
-| 4              | Machine screw (M3, .5mm pitch, 8mm)           | ![M3x.5mmx8mm](https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/920/92000A118p1-b01-digital@100p_635905730341152007.png)[McMaster-Carr](http://www.mcmaster.com/#92000A118) |
-| 4              | Machine screw (M3, .5mm pitch, 12mm)          | ![M3x.5mmx8mm](https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/920/92000A122p1-b01-digital@100p_635905731638612324.png)[McMaster-Carr](http://www.mcmaster.com/#92000A122) |
-| 2              | Machine screw (M3, .5mm pitch, 16mm)          | ![M3x.5mmx8mm](https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/920/92000A126p1-b01-digital@1x_635905710939463638.png)[McMaster-Carr](http://www.mcmaster.com/#92000A126)   |
-| 12             | Thin hex nut (M3, .5mm pitch, 1.8mm height)   | ![M3x.5mmx8mm](https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/906/90695A033p1-b01-digital@1x_635930395585344320.png)[McMaster-Carr](http://www.mcmaster.com/#90695a033)   |
+| 4              | Machine screw (M3, .5mm pitch, 8mm)           |(https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/920/92000A118p1-b01-digital@100p_635905730341152007.png)[McMaster-Carr](http://www.mcmaster.com/#92000A118) |
+| 4              | Machine screw (M3, .5mm pitch, 12mm)          | (https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/920/92000A122p1-b01-digital@100p_635905731638612324.png)[McMaster-Carr](http://www.mcmaster.com/#92000A122) |
+| 2              | Machine screw (M3, .5mm pitch, 16mm)          | (https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/920/92000A126p1-b01-digital@1x_635905710939463638.png)[McMaster-Carr](http://www.mcmaster.com/#92000A126)   |
+| 12             | Thin hex nut (M3, .5mm pitch, 1.8mm height)   |(https://www.mcmaster.com/mvA/Contents/gfx/ImageCache/906/90695A033p1-b01-digital@1x_635930395585344320.png)[McMaster-Carr](http://www.mcmaster.com/#90695a033)   |
 
 Assembly
 --------
