@@ -213,7 +213,7 @@ low-cost and simplicity of something like the
 [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) with the advanced
 features of \!DropBot (impedance-based measurement of position,
 velocity, etc.). We are currently developing prototypes, which you can
-follow \[wiki:DropBotV3Dev here\].
+follow [[here|DropBotV3Dev]].
 
 ### 2\. Integrate magnet for separation
 
