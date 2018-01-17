@@ -6,7 +6,7 @@ The control board is a shield for an
 It is responsible for: 
 - communication with the computer (over USB)
 - impedance-measurement (estimating drop position, velocity, etc.) 
-- control of other system hardware (SignalGeneratorBoard, HighVoltageSwitchingBoard, ExtensionModuleProtoBoard)
+- control of other system hardware ([[Signal Generator Board|SignalGeneratorBoard]], [[High-Voltage Switching Board|HighVoltageSwitchingBoard]], [[Extension Module Proto Board|ExtensionModuleProtoBoard]])
 
 ![](http://microfluidics.utoronto.ca/dropbot/media/control\_board/small/Control\_board\_v2.1(front).jpg)
 ![](http://microfluidics.utoronto.ca/dropbot/media/control\_board/small/Control\_board\_v2.1(back).jpg)
