@@ -27,3 +27,4 @@ Installation
 To install the filter, simply plug it into the ControlBoard as shown in the images below. Note that you also need to enable the filter within [Microdrop](http://microfluidics.utoronto.ca/microdrop). From the menu, select \`Tools/DMF control board/Configuration/Edit settings\`, and make sure the \`Use_antialiasing_filter\` check box is ticked.
 
 ![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/control_board_with_filter.jpg)
+![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/control_board-signal_generator_assembly_with_filter.jpg)
