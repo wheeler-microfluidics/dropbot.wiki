@@ -6,7 +6,7 @@ Anti-aliasing filter shield
 Introduction
 ------------
 
-The ControlBoard's circuit for measuring device capacitance/impedance is sensitive to high-frequency noise as can be seen in the following image of the feedback signal measured while actuating a test capacitor with a 1 kHz signal. Figures (a) and (b) show the time and frequency domain representations of the measured signal. The noise is a combination of higher-order harmonics and a high-frequency noise source of unknown origin. Figures (c) and (d) show the same signal after applying a low-pass filter.
+The [Control Board]'s circuit for measuring device capacitance/impedance is sensitive to high-frequency noise as can be seen in the following image of the feedback signal measured while actuating a test capacitor with a 1 kHz signal. Figures (a) and (b) show the time and frequency domain representations of the measured signal. The noise is a combination of higher-order harmonics and a high-frequency noise source of unknown origin. Figures (c) and (d) show the same signal after applying a low-pass filter.
 
 ![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/feedback_signal_FFT_\(noisy_and_filtered\).jpg)
 
