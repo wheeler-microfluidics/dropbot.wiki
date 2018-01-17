@@ -1,13 +1,13 @@
 # Coding Style Guide
 
-The [DropBot](http://microfluidics.utoronto.ca/dropbot) project contains
+The [[DropBot|Home]] project contains
 various software components written in either C++ (e.g., Arduino
 firmware and host proxies for the ControlBoard and other hardware
 modules) and Python (e.g., the
-[Microdrop](http://microfluidics.utoronto.ca/microdrop) UI and wrappers
+[Microdrop](https://github.com/sci-bots/microdrop/wiki) UI and wrappers
 for hardware proxies). Both the Python and Arduino ecosystems have their
-own style guidelines (e.g., Python's PEP8^\[\#1 1\]^ and Arduino's style
-guide^\[\#2 2\]^ and API style guide^\[\#3 3\]^).
+own style guidelines (e.g., Python's PEP8<sup>1</sup> and Arduino's style
+guide<sup>2</sup> and API style guide<sup>3</sup>).
 
 One option would be to use the Arduino style for all C++ code and PEP8
 for all Python code.
@@ -31,7 +31,7 @@ for all Python code.
 We chose to prioritize consistency across our code base and adopted a
 compromise between PEP8 and the Arduino style guides for both C++ and
 Python code. Where these styles conflict (e.g., naming conventions), we
-generally defer to PEP8 since the majority of the \!Microdrop/DropBot
+generally defer to PEP8 since the majority of the Microdrop/DropBot
 code is written in Python. This has the benefit that it reduces naming
 collisions on the Arduino, which has a cluttered global namespace.
 
@@ -63,12 +63,8 @@ collisions on the Arduino, which has a cluttered global namespace.
 
 ### References
 
-1\. [Span(id=1)](Span\(id=1\) "wikilink")
-[PEP8](http://legacy.python.org/dev/peps/pep-0008/). 2.
-[Span(id=2)](Span\(id=2\) "wikilink") [Arduino Style
-Guide](http://arduino.cc/en/Reference/StyleGuide). 3.
-[Span(id=3)](Span\(id=3\) "wikilink") [Arduino API Style
-Guide](http://arduino.cc/en/Reference/APIStyleGuide). 4. [Google C++
-Style
-Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
-5. Ticket \#3.
+1.[PEP8](http://legacy.python.org/dev/peps/pep-0008/) 
+2.[Arduino Style Guide](http://arduino.cc/en/Reference/StyleGuide) 
+3.[Arduino API Style Guide](http://arduino.cc/en/Reference/APIStyleGuide)
+4.[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+
