@@ -22,15 +22,14 @@ cable](http://www.digikey.com/product-detail/en/TTL-232R-5V/768-1028-ND/2003493)
 If you don't have an ISP programmer, you can use another Arduino (in our
 case, the Mega 2560 used by the control board) using the [ArduinoISP
 sketch](http://arduino.cc/en/Tutorial/ArduinoISP). All you'll need are 6
-\!Male/Female jumper wires (e.g.,
+Male/Female jumper wires (e.g.,
 <https://www.sparkfun.com/products/9140>).
 
 ## Step 1: Connect the ISP header on the target board to the Arduino Mega 2560 using 6 M/F jumper wires
 
 ISP headers have the following pinout:
 
-[Image(6-pin ISP
-header.svg​)](Image\(6-pin_ISP_header.svg​\) "wikilink")
+![](http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/BurningTheBootloader/6-pin%20ISP%20header.svg)
 
 Using jumper wires make the connections in the following table:
 
