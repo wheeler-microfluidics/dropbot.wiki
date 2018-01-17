@@ -61,11 +61,11 @@ Each data structure we propose contains attributes related to a
 particular part of a DMF system. Currently, we have defined 5 candidate
 structures.
 
-`1. Device connection graph `  
-`1. Device attributes`  
-`1. Electrode attributes`  
-`1. Electrode interface attributes`  
-`1. Electrode geometry`
+ `1. Device connection graph `  
+ `2. Device attributes`  
+ `3. Electrode attributes`  
+ `4. Electrode interface attributes`  
+ `5. Electrode geometry`
 
 It is our goal to define a language agnostic representation of each of
 these data structures. To do this, we propose an approach inspired by
