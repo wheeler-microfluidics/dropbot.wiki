@@ -1,56 +1,54 @@
-\= Control Board =
+Control Board
+-----------------
 
 The control board is a shield for an
-\[http://arduino.cc/en/Main/ArduinoBoardMega2560/ Arduino Mega 2560\].
-It is responsible for: \* communication with the computer (over USB) \*
-impedance-measurement (estimating drop position, velocity, etc.) \*
-control of other system hardware (SignalGeneratorBoard,
-HighVoltageSwitchingBoard,
-ExtensionModuleProtoBoard)
+[Arduino Mega 2560](http://arduino.cc/en/Main/ArduinoBoardMega2560/).
+It is responsible for: 
+- communication with the computer (over USB)
+- impedance-measurement (estimating drop position, velocity, etc.) 
+- control of other system hardware (SignalGeneratorBoard, HighVoltageSwitchingBoard, ExtensionModuleProtoBoard)
 
-\[\[http://microfluidics.utoronto.ca/dropbot/media/control\_board/small/Control\_board\_v2.1(front).jpg\]\]
-\[\[http://microfluidics.utoronto.ca/dropbot/media/control\_board/small/Control\_board\_v2.1(back).jpg\]\]
+![](http://microfluidics.utoronto.ca/dropbot/media/control\_board/small/Control\_board\_v2.1(front).jpg)
+![](http://microfluidics.utoronto.ca/dropbot/media/control\_board/small/Control\_board\_v2.1(back).jpg)
 
 To improve the accuracy of impedance/capacitance measurements, we
-recommend installing an AntiAliasingFilterShield.
+recommend installing an [[Anti-Aliasing Filter Shield|AntiAliasingFilterShield]].
 
-\== Software ==
+Software
+-----------------
 
 The
-\[http://microfluidics.utoronto.ca/trac/dropbot/browser/dmf\_control\_board\_software
-control board software\] consists of 2 components: \* Arduino firmware
-\* C++ software that runs on a computer (accessible through a Python
+[control board software](https://github.com/wheeler-microfluidics/dmf-control-board-firmware) consists of 2 components:
+- Arduino firmware
+- C++ software that runs on a computer (accessible through a Python
 API) for communicating with the Arduino
 
 In addition, there is a
-\[http://microfluidics.utoronto.ca/microdrop/browser/dmf\_control\_board\_plugin
-plugin\] which provides an interface to the ControlBoard for the
-\[http://microfluidics.utoronto.ca/microdrop Microdrop\] application.
+[plugin](https://github.com/wheeler-microfluidics/dmf_control_board_plugin) which provides an interface to the [[Control Board|ControlBoard]] for the
+[Microdrop](https://github.com/sci-bots/microdrop/wiki) application.
 You can install the latest version of the plugin within
-\[http://microfluidics.utoronto.ca/microdrop Microdrop\] by selecting
+ Microdrop by selecting
 the menu item `File/Manage plugins`. Click on the `Download plugin...`
 button and choose it from the list. This will automatically trigger
-installation of the appropriate firmware (see
-\[http://microfluidics.utoronto.ca/git/microdrop\_plugins\_\_\_dmf\_control\_board.git/blob\_plain/HEAD:/CHANGELOG
-what’s new\] in the latest version).
+installation of the appropriate firmware.
 
-\== Hardware ==
+Hardware
+-----------------
 
-You can download the \[http://www.kicad-pcb.org KiCAD\] designs for the
+You can download the [KiCAD](http://www.kicad-pcb.org) designs for the
 control board
-\[https://github.com/wheeler-microfluidics/kicad\_\_\_dmf\_control\_board
-here\].
+[here](https://github.com/wheeler-microfluidics/kicad___dmf_control_board)
 
-\=== Jumpers ===
+Jumpers
+-----------------
 
 \[\[images/Control\_board\_v2.1\_jumpers.2.jpg\]\]
 
 The control board has 9 jumpers which allow it to be operate in
 different system configurations (e.g., no power supply,
-\[http://arduino.cc/en/Main/arduinoBoardDue Arduino Due\] as a
-replacement for the \[http://arduino.cc/en/Main/ArduinoBoardMega2560
-Arduino Mega 2560\]). By default (i.e., using a power supply and
-\[http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560\]),
+[Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue) as a
+replacement for the [Arduino Mega 2560](http://arduino.cc/en/Main/ArduinoBoardMega2560) ). By default (i.e., using a power supply and
+[Arduino Mega 2560](http://arduino.cc/en/Main/ArduinoBoardMega2560 )),
 you should set the jumpers to match the image above. Details for each of
 the jumpers are given below.
 
@@ -65,42 +63,44 @@ supply.
 Jumpers `JP3-JP9` set the voltage level on the communication bus (`VCC`,
 `i2c`, and `SPI`). By default, these signals operate at `+5V`; however,
 these jumpers make it possible to use the
-\[http://arduino.cc/en/Main/arduinoBoardDue Arduino Due\] (which
+[Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue) (which
 operates at `+3.3V`) in place of the
-\[http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560\].
+[Arduino Mega 2560](http://arduino.cc/en/Main/ArduinoBoardMega2560).
 
-\== Developers ==
+Developers
+-----------------
 
 In order to compile the C++ code, it is recommended that you first setup
 the ‘’Microdrop’’ development environment as described
-\[http://microfluidics.utoronto.ca/microdrop/wiki/DeveloperGuide here\].
+[here](https://github.com/sci-bots/microdrop/wiki/Developer-guide).
 In addition, you will also need to install some dependencies by
-following the instructions for \[InstallingDependenciesWindows Windows\]
-or \[InstallingDependenciesLinux Linux\].
+following the instructions for [[Windows|InstallingDependenciesWindows]]
+or [[Linux|InstallingDependenciesLinux]].
 
-\=== Getting the source code ===
+Getting the source code
+-----------------
 
 All of the development files are tracked in a
-\[https://github.com/wheeler-microfluidics/dmf-control-board-firmware
-git repository\]. Assuming that you have \[http://git-scm.com/ git\]
+[git repository](https://github.com/wheeler-microfluidics/dmf-control-board-firmware). Assuming that you have [git](http://git-scm.com)
 installed on your computer, you can download the latest version of the
 source code by going to a command line and typing the command:
 
-{{{ git clone –recursive
-https://github.com/wheeler-microfluidics/dmf-control-board-firmware }}}
+`git clone –recursive https://github.com/wheeler-microfluidics/dmf-control-board-firmware`
 
 Assuming that everything is setup correctly, you should be able to build
-the software by running the command {{{scons}}}.
+the software by running the command `scons`.
 
-\== Calibrate high-voltage reference load ==
+Calibrate high-voltage reference load
+-----------------
 
-\=== Overview === The ControlBoard implements closed-loop control of the
+### Overview
+The [[Control Board|ControlBoard]] implements closed-loop control of the
 electrode actuation voltage. This is achieved by measuring the voltage
 output by the amplifier, and using the measured value to dynamically
-adjust the low-voltage output of the SignalGeneratorBoard until the
+adjust the low-voltage output of the [[Signal Generator Board|SignalGeneratorBoard]] until the
 desired high-voltage output is reached.
 
-To measure the high-voltage signal from the amplifier, the ControlBoard
+To measure the high-voltage signal from the amplifier, the [[Control Board|ControlBoard]]
 includes attenuation circuitry to reduce the high-voltage signal to a
 level that is within the input range of the ADC of the Arduino (0-5 V).
 The attenuation circuit includes a bank of several reference resistors,
@@ -113,22 +113,23 @@ attenuate any high-voltage signal, selecting the largest reference
 resistor that does not saturate the ADC maximizes the signal-to-noise
 ratio.
 
-Between \!DropBot builds, there are several components that may cause
+Between DropBot builds, there are several components that may cause
 slight variations in system characteristics. In the case of the
 high-voltage attenuation circuitry on the control board, the most
-significant sources of variation are the ‘’reference resistor
-values’‘and the associated’‘parasitic capacitance’’ of each
+significant sources of variation are the _reference resistor
+values_ and the associated _parasitic capacitance_ of each
 resistor. To compensate for these variations, it is necessary to
 calibrate the ControlBoard to match the actual resistance and parasitic
 capacitance values of the attenuation circuitry.
 
-\=== Procedure === \# Launch the Microdrop application. \#
-’‘(optional)’‘If this is not the first time calibrating the
-\!DropBot, you may want to reset the calibration values to ensure
+### Procedure 
+1 Launch the Microdrop application. 
+2 (_optional_)If this is not the first time calibrating the
+DropBot, you may want to reset the calibration values to ensure
 appropriate initial conditions for the fitting process used during
 calibration. To reset the calibration to defaults, select the menu item
-`Tools/DMF control board/Configuration/Reset to default values`. \#
-Select the menu item `Tools/DMF control board/Calibration/Calibrate
+`Tools/DMF control board/Configuration/Reset to default values`. 
+3 Select the menu item `Tools/DMF control board/Calibration/Calibrate
 reference load`.
 \[\[http://microfluidics.utoronto.ca/dropbot/media/calibrate\_reference\_load/images/1-intro.jpg\]\]
 \# Connect an oscilloscope to the output of the amplifier following the
@@ -148,15 +149,18 @@ reference load, you may wish to enable auto-amplifier-gain adjustment.
 From the menu, select `Tools/DMF control board/Configuration/Edit
 settings`, and click on the `Auto_adjust_amplifier_gain` check box.
 
-\== Calibrate device load ==
+Calibrate device load
+-----------------
 
-\=== Overview === The device load circuit measures the impedance between
+### Overview 
+The device load circuit measures the impedance between
 all actuated electrodes and the top plate. These measurements are used
 to estimate the location of drops on the devices and to determine their
 velocity. Impedance is inversely proportional to the volume of liquid
 between the actuated electrodes and the top plate.
 
-\=== Procedure === \# Launch the Microdrop application. \#
+### Procedure
+ \# Launch the Microdrop application. \#
 ’‘(optional)’‘Install the
 \[\[AntiAliasingFilterShield\#anti-aliasing-filter-shield\]\] and verify
 that it is enabled. \# Select the menu item `Tools/DMF control
