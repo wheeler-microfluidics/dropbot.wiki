@@ -174,7 +174,7 @@ Assembly
  - Step 2: [Install the control board plugin](https://github.com/wheeler-microfluidics/microdrop/wiki/UserGuide#installing-the-control-board-plugin)
  - Step 3: [Install the Arduino Mega 2560 driver](https://github.com/sci-bots/microdrop/wiki/User-guide#installing-the-device-driver)
  - Step 4. [[Burn a bootloader|BurningTheBootloader]] onto the signal generator board
- - Step 5. [[Flash the signal generator board firmware|SignalGeneratorBoard#Flashing]]
+ - Step 5. [[Flash the signal generator board firmware|SignalGeneratorBoard#flashing]]
  - Step 6. [[Flash the control board firmware|TroubleshootingGuide#FlashingnewfirmwareontotheArduino]]
  - Step 7. Set the [[control board jumpers|ControlBoard#Jumpers]]
  - Step 8. Set the [[signal generator board jumpers|SignalGeneratorBoard#Jumpers]]
