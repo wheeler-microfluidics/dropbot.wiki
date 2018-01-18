@@ -1,4 +1,4 @@
-# \!DropBots in the Wild
+# DropBots in the Wild
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -21,6 +21,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+
 This page lists of all of the known \!DropBot systems out there in the
 world. If you have one to add, create a wiki page or add a link to
 another website/blog documenting your progress and send an email to
@@ -36,8 +37,7 @@ Sikanen](http://tuhat.halvi.helsinki.fi/portal/en/persons/tiina-sikanen%28d8c7e6
 
 ### [Garrell Lab](http://www.chemistry.ucla.edu/directory/garrell-robin-l) at UCLA
 
-[Image(Garrell lab dropbot.jpg​,
-600px)](Image\(Garrell_lab_dropbot.jpg​,_600px\) "wikilink")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotsInTheWild/Garrell%20lab%20dropbot.jpg" height="546">
 
 ### [Jeffrey Lab](http://web.stanford.edu/group/sjeffreylab/) at Stanford
 
@@ -49,16 +49,13 @@ California
 
 ### [Institute of Microstructure Technology](http://www.imt.kit.edu/index.php) at KIT
 
-Karlsruhe Institute of Technology [BR](BR "wikilink") [Image(KIT.jpg​,
-600px)](Image\(KIT.jpg​,_600px\) "wikilink")
-
+Karlsruhe Institute of Technology <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotsInTheWild/KIT.jpg" height="546">
 ### [Cheng Lab](http://www.sustc.edu.cn/en/faculty/view/alias/VgOy8T1coh) at SUSTC
 
 South University of Science and Technology of China (SUSTC), Shenzhen
-[BR](BR "wikilink") [Image(Cheng lab 1.jpg​,
-340px)](Image\(Cheng_lab_1.jpg​,_340px\) "wikilink") [Image(Cheng lab
-2.jpg​,
-260px)](Image\(Cheng_lab_2.jpg​,_260px\) "wikilink")
+
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotsInTheWild/Cheng%20lab%201.jpg" height="346">
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotsInTheWild/Cheng%20lab%202.jpg" height="446">
 
 ### [Biomicrofluidics](http://www.benhawkinsresearch.com/) and [MEMS](http://www.sjsu.edu/mems/) labs at San Jose State University
 
@@ -76,8 +73,7 @@ Here are the [STL
 files](https://mail.google.com/mail/u/0/#search/stl/14f94760c83b9805)
 for a 3D printed case.
 
-[Image(JBEI.jpg​,
-400px)](Image\(JBEI.jpg​,_400px\) "wikilink")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotsInTheWild/JBEI.jpg" height="546">
 
 ### [Horton Lab](http://www.shcc.org/index.php/research/horton-laboratory/) at the Shriners Hospital for Children
 
@@ -91,4 +87,4 @@ Moscow, Russia
 
 Berlin, Germany
 
-[Image(Berlin.jpg​, 600px)](Image\(Berlin.jpg​,_600px\) "wikilink")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotsInTheWild/Berlin.jpg" height="546">
