@@ -47,7 +47,7 @@ where **COM#** is the name of the COM port (e.g., COM1) and **VERSION_NUMBER** i
 
 If you're using the latest control board hardware version (2.1) and you only have one COM port, you can use the simplified command:
 
-    `python -m dmf_control_board_firmware.bin.upload mega2560`
+`python -m dmf_control_board_firmware.bin.upload mega2560`
 
 ### Verifying the control board firmware
 
@@ -68,9 +68,9 @@ been
 installed](https://github.com/sci-bots/microdrop/wiki/User-guide#installing-the-device-driver)
 and that the operating system can see the Arduino. In Windows, you
 should check this by opening the "Device Manager". Next you should
-[#Verifyingthecontrolboardfirmware verify that the firmware has been
-flashed]. If not or if it is an unexpected version, try
-[#FlashingnewfirmwareontotheArduino (re)flashing].
+[[verify that the firmware has been
+flashed|#Verifyingthecontrolboardfirmware]]. If not or if it is an unexpected version, try
+[[(re)flashing|#FlashingnewfirmwareontotheArduino]].
 
 Another issue that can prevent the control board from connecting is if
 the serial port is being tied up by another program (e.g., the Arduino
@@ -106,10 +106,9 @@ make sure that the Arduino that is connected to the control board is
 plugged into a computer over USB and that it has an active connection
 (e.g., using [Microdrop](http://microfluidics/microdrop)). If you can't
 connect, [[verify that the firmware
-has been flashed|#Verifyingthecontrolboardfirmware]]. If the firmware has been flashed and you're still
+has been flashed|#Verifying-the-control-board-firmware]]. If the firmware has been flashed and you're still
 having problems, you also need to make sure that
- [[it reports the correct hardware
-version|#Verifyingthecontrolboardfirmware]]. Different hardware versions use different Arduino pins to
+ [[it reports the correct hardware version|#Verifyingthecontrolboardfirmware]]. Different hardware versions use different Arduino pins to
 pull the "power on" pin
 low.
 
