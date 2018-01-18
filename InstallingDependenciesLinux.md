@@ -11,11 +11,13 @@ that uses the *math.h* library. Comment out line 79 in the file
 "/home/**username**/arduino/hardware/arduino/cores/arduino/wiring.h" so
 that it looks like this: 
 
-## Installing the \!OneWire library
+`// #define round(x)     ((x)>=0?(long)((x)+0.5):(long)((x)-0.5))`
+
+## Installing the OneWire library
 
 [OneWire](http://www.arduino.cc/playground/Learning/OneWire) is a
 proprietary communications standard for communicating with a family of
 affordable sensors (e.g., temperature, humidity, etc.). Download and
 extract the contents of
 [this](http://www.pjrc.com/teensy/arduino_libraries/OneWire.zip) zip
-file to "/home/**username**/libraries/\!OneWire".
+file to "/home/**username**/libraries/OneWire".
