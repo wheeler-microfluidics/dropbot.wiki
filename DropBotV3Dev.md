@@ -52,7 +52,7 @@ github](https://github.com/wheeler-microfluidics/kicad___64-channel_switching_bo
 The PCB takes a HV input and breaks out all control pins to a 5x2 header
 (which we will connect to an Arduino to test). The HV outputs are
 connected to pogo pins that are compatible with the standard \!DropBot
-[connector](http://microfluidics.utoronto.ca/trac/dropbot/wiki/120ChannelDeviceConnector)
+[[connector|120ChannelDeviceConnector]]
 (one PCB can be connected to each side of the device, but it looks like
 the connector will need to be modified a bit to allow clearance on one
 of the sides).
