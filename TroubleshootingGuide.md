@@ -68,9 +68,8 @@ been
 installed](https://github.com/sci-bots/microdrop/wiki/User-guide#installing-the-device-driver)
 and that the operating system can see the Arduino. In Windows, you
 should check this by opening the "Device Manager". Next you should
-[[verify that the firmware has been
-flashed|TroubleshootingGuide#Verifying-the-control-board-firmware]]. If not or if it is an unexpected version, try
-[[(re)flashing|#FlashingnewfirmwareontotheArduino]].
+[[verify that the firmware has been flashed|TroubleshootingGuide#verifying-the-control-board-firmware]]. If not or if it is an unexpected version, try
+[[(re)flashing|TroubleshootingGuide#flashing-new-firmware-onto-the-arduino]].
 
 Another issue that can prevent the control board from connecting is if
 the serial port is being tied up by another program (e.g., the Arduino
@@ -105,10 +104,9 @@ There are a couple of reasons why requirement (b) may not be met. First,
 make sure that the Arduino that is connected to the control board is
 plugged into a computer over USB and that it has an active connection
 (e.g., using [Microdrop](http://microfluidics/microdrop)). If you can't
-connect, [[verify that the firmware
-has been flashed|#Verifying-the-control-board-firmware]]. If the firmware has been flashed and you're still
+connect, [[verify that the firmware has been flashed|TroubleshootingGuide#verifying-the-control-board-firmware]]. If the firmware has been flashed and you're still
 having problems, you also need to make sure that
- [[it reports the correct hardware version|#Verifyingthecontrolboardfirmware]]. Different hardware versions use different Arduino pins to
+ [[it reports the correct hardware version|TroubleshootingGuide#verifying-the-control-board-firmware]]. Different hardware versions use different Arduino pins to
 pull the "power on" pin
 low.
 
