@@ -69,7 +69,7 @@ installed](https://github.com/sci-bots/microdrop/wiki/User-guide#installing-the-
 and that the operating system can see the Arduino. In Windows, you
 should check this by opening the "Device Manager". Next you should
 [[verify that the firmware has been
-flashed|#Verifyingthecontrolboardfirmware]]. If not or if it is an unexpected version, try
+flashed|TroubleshootingGuide#Verifying-the-control-board-firmware]]. If not or if it is an unexpected version, try
 [[(re)flashing|#FlashingnewfirmwareontotheArduino]].
 
 Another issue that can prevent the control board from connecting is if
