@@ -132,18 +132,18 @@ any switches that are not operating as expected.
 1. Launch the Microdrop application **(make sure that the amplifier is
 off before you launch Microdrop, otherwise [you may cause damage to the
 system](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/))**.
-2. Select the menu item `Tools/DMF control board/Test channels...`. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/1-intro.jpg" height="400">
+2. Select the menu item `Tools/DMF control board/Test channels...`. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/1-intro.jpg" height="350">
 3. Connect the TestBoard to the \!DropBot following the wizard's
 instructions,
 i.e.,
     a. Connect the !DropBot `Out to Amp` to the amplifier input.  
     b. Connect the amplifier output to !DropBot `In from Amp`.  
     c. Connect the HV signal cable for the switching board you wish to test to the TestBoard.  
-    d. Clip the `red` alligator clip on the feedback cable to the TestBoard's ground pad. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/2-connect%20hardware.jpg" height="400">
+    d. Clip the `red` alligator clip on the feedback cable to the TestBoard's ground pad. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/2-connect%20hardware.jpg" height="350">
 4. Select the channels corresponding to the switching board you wish to
-test.<img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/3-select%20switching%20board.jpg" height="400">
+test.<img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/3-select%20switching%20board.jpg" height="350">
 5. The system will perform a measurement for each relay switch on the
-board. This should take \< 1 min. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/4-record%20measurements.jpg" height="400">
+board. This should take \< 1 min. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/4-record%20measurements.jpg" height="350">
 6. Verify that the C,,measured,,/C,,expected,, ratio looks reasonable
 for all of the switches. Ideally, it should be exactly 1, but anywhere
 between ~0.5-1.5 is probably ok. Part of the reason that there is a
