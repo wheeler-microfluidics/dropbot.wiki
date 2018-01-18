@@ -58,34 +58,24 @@ the connector will need to be modified a bit to allow clearance on one
 of the sides).
 
 We connected an 80V source to the HV pin and toggled all pins with an
-Arduino ([sketch​](attachment:HV507_toggle.ino)), verifying that all
+Arduino ([sketch​](https://github.com/wheeler-microfluidics/HV507-Test-Sketch/blob/master/HV507_toggle.ino)), verifying that all
 pins worked with an oscilloscope.
 
-[Image(64-channel switching board.jpg,
-300px)](Image\(64-channel_switching_board.jpg,_300px\) "wikilink")
-[Image(switching board in connector.jpg,
-300px)](Image\(switching_board_in_connector.jpg,_300px\) "wikilink")
-[Image(switching board header.png​,
-300px)](Image\(switching_board_header.png​,_300px\) "wikilink")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/64-channel%20switching%20board.jpg" height="300"> <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/switching%20board%20in%20connector.jpg" height="300"> <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/switching%20board%20header.png" height="200">
 
 #### Links:
 
-`* `[`HV507`` ``product``
-``page`](http://www.microchip.com/wwwproducts/Devices.aspx?product=HV507)  
-`* `[`Arduino`` ``SPI``
-``reference`](https://www.arduino.cc/en/Reference/SPI)  
-`* `[`KiCad``
-``files`](https://github.com/wheeler-microfluidics/kicad___64-channel_switching_board)
+`* `[`HV507 product page`](http://www.microchip.com/wwwproducts/Devices.aspx?product=HV507)  
+`* `[`Arduino SPI reference`](https://www.arduino.cc/en/Reference/SPI)  
+`* `[`KiCad files`](https://github.com/wheeler-microfluidics/kicad___64-channel_switching_board)
 
 ### 1b. Design proto board
 
-Build a proto board (based on the ExtensionModuleProtoBoard) that can
+Build a proto board (based on the [[Extension Module Proto Board|ExtensionModuleProtoBoard]]) that can
 control two HV507 PCBs
-(\[wiki:DropBotV3Dev\#a1a.DemonstrateswitchingofHVDC from 1a\]) with
-10-pin ribbon cables.
+([[from 1a|DropBotV3Dev#1a-demonstrate-switching-of-hv-dc]] with 10-pin ribbon cables.
 
-[Image(HV507 driver board prototype.jpg​,
-300px)](Image\(HV507_driver_board_prototype.jpg​,_300px\) "wikilink")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/HV507%20driver%20board%20prototype.jpg" height="300">
 
 ### 1c. Develop firmware to control HV switching from Python
 
@@ -116,8 +106,7 @@ design used by the
 
 ### 2a. Test HV boost converter
 
-[Image(Nixie driver.jpg,
-300px)](Image\(Nixie_driver.jpg,_300px\) "wikilink")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/Nixie%20driver.jpg" height="300")
 
 ### 2b. Modify design for digital control by Arduino
 
