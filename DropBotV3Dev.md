@@ -61,7 +61,7 @@ We connected an 80V source to the HV pin and toggled all pins with an
 Arduino ([sketch​](https://github.com/wheeler-microfluidics/HV507-Test-Sketch/blob/master/HV507_toggle.ino)), verifying that all
 pins worked with an oscilloscope.
 
-<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/64-channel%20switching%20board.jpg" height="300"> <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/switching%20board%20in%20connector.jpg" height="300"> <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/switching%20board%20header.png" height="200">
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/64-channel%20switching%20board.jpg" height="250"> <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/switching%20board%20in%20connector.jpg" height="250"> <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/switching%20board%20header.png" height="200">
 
 #### Links:
 
@@ -106,7 +106,7 @@ design used by the
 
 ### 2a. Test HV boost converter
 
-<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/Nixie%20driver.jpg" height="300")
+<img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/DropBotV3Dev/Nixie%20driver.jpg" height="300">
 
 ### 2b. Modify design for digital control by Arduino
 
