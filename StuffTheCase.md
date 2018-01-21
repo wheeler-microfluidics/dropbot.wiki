@@ -19,7 +19,7 @@
 Start with an empty case with the front panel
 removed.
 
-<img src="http://microfluidics.utoronto.ca/dropbot/media/stuff_the_case/step_1_install_PSU/a_empty_case.jpg" width="400>
+<img src="http://microfluidics.utoronto.ca/dropbot/media/stuff_the_case/step_1_install_PSU/a_empty_case.jpg" width="400">
 
 Slide the MicroATX power supply into the back corner of the case making
 sure that the fan is lined up with the hole in the side and that the
