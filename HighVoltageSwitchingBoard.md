@@ -50,8 +50,7 @@ photo below):
 
 4. If the High-Voltage Switching Board is being powered by the \!DropBot's
 power supply (i.e., if you're updating the firmware in an assembled
-system and it is being powered over the [[ommunication bus ribbon cable|CommunicationBusRibbonCable
-c]]), make sure that "USB\_POWER" jumper is
+system and it is being powered over the [[communication bus ribbon cable|CommunicationBusRibbonCable]]), make sure that "USB\_POWER" jumper is
 removed. If the board is not being powered (i.e., the power LED is off),
 you will need to connect the "USB\_POWER" jumper to supply power from
 the FTDI cable. 
