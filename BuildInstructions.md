@@ -196,5 +196,5 @@ electronics. Also, [avoid turning on the amplifier until after you have
 launched
 Microdrop](Always-make-sure-that-the-amplifier-is-off-when-you-launch-Microdrop!).
 
- 1. [[Calibrate the high-voltage reference load|ControlBoard#Calibratehigh-voltagereferenceload]]
- 2. [[Calibrate the device load|ControlBoard#Calibratedeviceload]]
+ 1. [[Calibrate the high-voltage reference load|ControlBoard#calibrate-high-voltage-reference-load]]
+ 2. [[Calibrate the device load|ControlBoard#calibrate-device-load]]
