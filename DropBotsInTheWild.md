@@ -4,7 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [\!DropBots in the Wild](#%5Cdropbots-in-the-wild)
+- DropBots in the Wild
     - [Wheeler Lab at the University of Toronto (7 systems)](#wheeler-lab-at-the-university-of-toronto-7-systems)
     - [Sikanen Lab at the University of Helsinki](#sikanen-lab-at-the-university-of-helsinki)
     - [Garrell Lab at UCLA](#garrell-lab-at-ucla)
