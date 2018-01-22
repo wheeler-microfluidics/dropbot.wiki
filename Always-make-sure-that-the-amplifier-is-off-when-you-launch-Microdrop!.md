@@ -8,7 +8,7 @@
 
 ------------------------------------------------
 
-We’ve recently noticed strange things happening when connecting/re-connecting to the [control board][cb] during an experiment (e.g., drops randomly moving on the device, electrolysis, etc.), and while testing out the [new hardware calibration routines][md-1-preview] (e.g., several fried op-amps in the feedback circuit). We hooked up an oscilloscope to the system and ran some tests to figure out what was going on.
+We’ve recently noticed strange things happening when connecting/re-connecting to the [control board][cb] during an experiment (e.g., drops randomly moving on the device, electrolysis, etc.), and while testing out the [high-voltage reference load calibration routine](ControlBoard#calibrate-high-voltage-reference-load) and the [device load calibration routine](ControlBoard#calibrate-device-load) (e.g., several fried op-amps in the feedback circuit). We hooked up an oscilloscope to the system and ran some tests to figure out what was going on.
 
 When you initiate a connection to the DropBot (e.g., by launching the [Microdrop][md] application), the control board pulls a pin on the ATX power supply low to turn it on. This provides power to the daughter boards (e.g., the [signal-generator board][sgb] and [high-voltage switching boards][hvsb]), which then power-up and initialize. During the power-up of the [signal-generator board][sgb], transient voltages appear on the output pin within the first ~200 ms; if the amplifier is on during this time, it can output voltages in excess of +/- 200 V.
 
