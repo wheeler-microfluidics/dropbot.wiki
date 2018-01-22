@@ -8,13 +8,13 @@ We’ve recently noticed strange things happening when connecting/re-connecting 
 
 When you initiate a connection to the DropBot (e.g., by launching the [Microdrop][md] application), the control board pulls a pin on the ATX power supply low to turn it on. This provides power to the daughter boards (e.g., the [signal-generator board][sgb] and [high-voltage switching boards][hvsb]), which then power-up and initialize. During the power-up of the [signal-generator board][sgb], transient voltages appear on the output pin within the first ~200 ms; if the amplifier is on during this time, it can output voltages in excess of +/- 200 V.
 
-![Oscilloscope screen showing high-voltage transients measured on the amplifier output during DropBot initialization. Each vertical line represents 100V](images/high-voltage-transients-on-amplifier-outut.jpg)
-Oscilloscope screen showing high-voltage transients measured on the amplifier output during DropBot initialization. Each vertical line represents 100V.
+![Oscilloscope screen showing high-voltage transients measured on the amplifier output during DropBot initialization. Each y-axis tick represents 100V](images/high-voltage-transients-on-amplifier-outut.jpg)
+Oscilloscope screen showing high-voltage transients measured on the amplifier output during DropBot initialization. Each y-axis tick represents 100V.
 
 Because the [high-voltage switching boards][hvsb] are uninitialized at this point, high-voltage transients also appear on the outputs of all channels (though they are attenuated by roughly 50%).
 
-![Oscilloscope screen showing high-voltage transients measured on channel 0 during DropBot initialization. Each vertical line represents 100V.](images/high-voltage-transients-on-channel-0.jpg)
-Oscilloscope screen showing high-voltage transients measured on channel 0 during DropBot initialization. Each vertical line represents 100V.
+![Oscilloscope screen showing high-voltage transients measured on channel 0 during DropBot initialization. Each y-axis tick represents 100V.](images/high-voltage-transients-on-channel-0.jpg)
+Oscilloscope screen showing high-voltage transients measured on channel 0 during DropBot initialization. Each y-axis tick represents 100V.
 
 These transients can cause damage to a connected DMF device (e.g., dielectric breakdown, electrolysis, etc.) if it is loaded with liquid. They can also damage the [control board][cb]'s impedance measurement (feedback) circuit if the test board is connected, since this board contains many large capacitors which provide a low-impedance path to the feedback circuit. In fact, this scenario caused us to fry several op-amps on our control board, which helped us to identify the problem.
 
