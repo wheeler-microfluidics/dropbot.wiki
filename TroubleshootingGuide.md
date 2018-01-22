@@ -148,7 +148,7 @@ reference (Aref)` value. If either one is significantly off, it is
 usually a sign that op-amp `IC4` has been damaged. This problem is
 commonly caused by high-voltage transients produced when the DropBot
 is [powered on while the amplifier is
-on](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/).
+on](Always-make-sure-that-the-amplifier-is-off-when-you-launch-Microdrop!).
 To help avoid this problem, make sure that the amplifier is off when
 launching Microdrop. You can replace the op-amp chip using a [hot-air
 rework station](https://www.sparkfun.com/tutorials/391).
