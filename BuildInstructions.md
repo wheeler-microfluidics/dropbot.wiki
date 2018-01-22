@@ -194,7 +194,7 @@ System calibration
 them have a short, applying a high-voltage signal may cause damage to the
 electronics. Also, [avoid turning on the amplifier until after you have
 launched
-Microdrop](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/).
+Microdrop](Always-make-sure-that-the-amplifier-is-off-when-you-launch-Microdrop!).
 
  1. [[Calibrate the high-voltage reference load|ControlBoard#Calibratehigh-voltagereferenceload]]
  2. [[Calibrate the device load|ControlBoard#Calibratedeviceload]]
