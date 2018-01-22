@@ -130,7 +130,7 @@ any switches that are not operating as expected.
 
 1. Launch the Microdrop application **(make sure that the amplifier is
 off before you launch Microdrop, otherwise [you may cause damage to the
-system](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/))**.
+system](Always-make-sure-that-the-amplifier-is-off-when-you-launch-Microdrop!))**.
 2. Select the menu item `Tools/DMF control board/Test channels...`. <img src="http://microfluidics.utoronto.ca/dropbot/media/test_channels/images/1-intro.jpg" height="350">
 3. Connect the TestBoard to the \!DropBot following the wizard's
 instructions,
