@@ -9,7 +9,7 @@
     - [Flashing new firmware onto the Arduino](#flashing-new-firmware-onto-the-arduino)
     - [Verifying the control board firmware](#verifying-the-control-board-firmware)
     - [Can't connect to the control board](#cant-connect-to-the-control-board)
-    - [The \!DropBot power supply doesn't turn on](#the-%5Cdropbot-power-supply-doesnt-turn-on)
+    - [The DropBot power supply doesn't turn on](#the-%5Cdropbot-power-supply-doesnt-turn-on)
     - [Error message: "Analog channels \[0,1\] appear to be damaged. You may need to replace the op-amp on the control board"](#error-message-analog-channels-%5C%5C01%5C-appear-to-be-damaged-you-may-need-to-replace-the-op-amp-on-the-control-board)
       - [Analog reference is too low](#analog-reference-is-too-low)
 
@@ -85,7 +85,7 @@ number). If you have one of these boards, you can get it to work by
 firmware](http://www.wayneandlayne.com/blog/2011/02/16/fixing-linux-firmware-issues-on-arduino-mega-2560/)
 on the Arduino.
 
-### The \!DropBot power supply doesn't turn on
+### The DropBot power supply doesn't turn on
 
 In order for the power supply to turn on, it must (a) have a [minimum
 load](http://www.playtool.com/pages/psuunderload/mincurrent.html)
