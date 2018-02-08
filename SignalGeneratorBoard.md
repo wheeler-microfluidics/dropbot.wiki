@@ -32,22 +32,24 @@ chip, follow [[these instructions|BurningTheBootloader]].
 2. To flash the firmware using the Arduino IDE, the package needs to be extracted to
 a folder called "signal_generator" (the folder has to have the same
 name as the "*.ino" sketch file contained within it). 
-3. Connect the SignalGeneratorBoard to your computer using the FTDI cable making sure
+3. Before compiling, copy the file "Config.h.skeleton" to "Config.h" into the folder with your sketch file and set the
+hardware version parameters to match your signal generator board version.
+4. Connect the SignalGeneratorBoard to your computer using the FTDI cable making sure
 that you have the header in the right orientation (see photo
 below):                                                                                                                
     <img src="http://microfluidics.utoronto.ca/trac/dropbot/raw-attachment/wiki/SignalGeneratorBoard/signal_generator_board_programming.jpg" height="550">
 
-4. If the signal generator is being powered by the DropBot's power
+5. If the signal generator is being powered by the DropBot's power
 supply (i.e., if you're updating the firmware in an assembled system and
 it is being powered over the [[communication bus ribbon cable|CommunicationBusRibbonCable]] ), make sure that the "USB\_POWER" jumper is removed.
 If the board is not being powered (i.e., the power LED is off), you will
 need to connect the "USB\_POWER" jumper to supply power from the FTDI
 cable. 
-5. Open the sketch file ("signal\_generator.ino") in the Arduino
+6. Open the sketch file ("signal\_generator.ino") in the Arduino
 IDE (either 1.0.x or 1.5.x versions should work). 
-6. Choose the port corresponding to the SignalGeneratorBoard in the "Tools/Port" menu and
+7. Choose the port corresponding to the SignalGeneratorBoard in the "Tools/Port" menu and
 select "Arduino Uno" from the "Tools/Board" menu. 
-7. Press the "Upload" button to compile and upload the firmware to the board.
+8. Press the "Upload" button to compile and upload the firmware to the board.
 
 ## Hardware
 
