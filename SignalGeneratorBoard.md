@@ -16,8 +16,7 @@
 The signal generator board produces sine waves at voltages up to 20
 Vpk-pk and frequencies ranging from 100 Hz to 50 kHz. It communicates
 with the [[Control Board|ControlBoard]] over the
-[[Communication Bus Ribbon
-Cable|CommunicationBusRibbonCable]].
+[[Communication Bus Ribbon Cable|CommunicationBusRibbonCable]].
 
 <img src="http://microfluidics.utoronto.ca/dropbot/media/signal_generator_board/small/Signal_Generator_Board_v1.2(front).jpg" height="300"> <img src="http://microfluidics.utoronto.ca/dropbot/media/signal_generator_board/small/Signal_Generator_Board_v1.2(back).jpg" height="300">
 ## Firmware
