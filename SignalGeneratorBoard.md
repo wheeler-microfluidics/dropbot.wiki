@@ -66,8 +66,7 @@ FTDI programming headers. This should only be connected if the
 disconnected or if the DropBot power supply is off. 
 2. The "5Vp-p/20Vp-p selection jumper" sets the output voltage range. Normally,
 the "20Vp-p" option should be selected, however, this relies on having
-+/- 12V supplied over the [[signal generator
-power cable|SignalGeneratorPowerCable]].
++/- 12V supplied over the [[Signal Generator power cable|SignalGeneratorPowerCable]].
 
 ### Calibration
 
