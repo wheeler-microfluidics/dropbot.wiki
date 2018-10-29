@@ -41,6 +41,12 @@ case.
 
 ## Step 2: Assemble the control board/signal generator board/Arduino
 
+**(Optional)**
+If you are going to be using the [Anti-aliasing filter shield](https://github.com/wheeler-microfluidics/dropbot/wiki/AntiAliasingFilterShield) install it before attaching the Signal Generator board to the Control board. To install the filter, simply plug it into the ControlBoard as shown in the images below. Note that you will also need to enable the filter within [Microdrop](http://microfluidics.utoronto.ca/microdrop). From the menu, select \`Tools/DMF control board/Configuration/Edit settings\`, and make sure the \`Use_antialiasing_filter\` check box is ticked.
+
+![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/control_board_with_filter.jpg)
+![](http://microfluidics.utoronto.ca/dropbot/media/anti-aliasing_filter/control_board-signal_generator_assembly_with_filter.jpg)
+
 Using 2 x 20mm standoffs and 4 x M3x8mm screws, attach the signal
 generator board to the control
 board.
